@@ -8,14 +8,18 @@ Free, structured preparation for Databricks data engineers, from first principle
 
 - **Curriculum:** 12 in-depth lessons in four stages, with comparison tables, exam traps and quick checks
 - **Code Lab:** 15 guided exercises in PySpark, SQL and YAML with instant checklist feedback and model solutions
-- **Practice questions:** 146 original exam-style questions organised by official exam domain
-- **Mock exams:** timed Associate (45 questions, 90 minutes) and Professional (60 questions, 120 minutes) exams
+- **Practice questions:** 166 original exam-style questions organised by official exam domain
+- **Mock exams:** timed Associate (45 questions, 90 minutes), Associate renewal (25 questions, 60 minutes) and Professional (60 questions, 120 minutes) exams
 - **Hands-on projects:** three portfolio projects using Databricks sample data
 - **Revision Hub:** 40 flashcards, renamed features, key numbers, a decision guide and a syntax reference
 
 Content is aligned to the Databricks Certified Data Engineer Associate exam guide (updated 6 August 2026) and the Professional exam guide (effective 9 October 2026).
 
 All questions are original and written from the official exam objectives. They are not reproductions of real exam content.
+
+## Feedback
+
+Spotted a mistake or have an idea? [Open an issue](https://github.com/Levin29/Levin-s-Lakehouse-Hero/issues/new). Every practice question also has a "Report an issue" link.
 
 ## Disclaimer
 

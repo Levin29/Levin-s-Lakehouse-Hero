@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lakehouse Hero</title>
-<meta name="description" content="Free Databricks data engineering course and certification prep: 12 lessons, a hands-on Code Lab, 146 practice questions, timed mock exams for the Data Engineer Associate and Professional exams, projects and a revision cheat sheet.">
+<meta name="description" content="Free Databricks data engineering course and certification prep: 12 lessons, a hands-on Code Lab, 166 practice questions, timed mock exams for the Data Engineer Associate and Professional exams, projects and a revision cheat sheet.">
 <meta property="og:title" content="Lakehouse Hero: Databricks Data Engineering, Zero to Certified">
 <meta property="og:description" content="Free lessons, coding exercises, practice questions and timed mock exams for the Databricks Data Engineer Associate and Professional certifications.">
 <meta property="og:type" content="website">
@@ -19,7 +19,7 @@
    COLOUR white ground, steel panels, black ink, signal red accent, bronze/silver/gold for stages
    TYPE Inter Tight 800 display + Inter text + JetBrains Mono for code
    LAYOUT each view opens with a steel header band (title + summary), working area beneath; phone stacks */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--ink:light-dark(#0b0d0f,#eef1f3);--panel:light-dark(#d5dbe0,#23292e);--soft:light-dark(#f1f4f6,#1d2226);--line:light-dark(#c3ccd3,#384047);--mute:light-dark(#47505a,#a6b0b8);--red:light-dark(#d01e13,#ff5246);--ok:light-dark(#0b7a3e,#46c97f);--warn:light-dark(#a86a00,#f0b545);--bronze:#b5733e;--silver:#8e98a1;--gold:#d2a22a;--code:#0f1215}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--ink:light-dark(#0b0d0f,#eef1f3);--panel:light-dark(#d5dbe0,#23292e);--soft:light-dark(#f1f4f6,#1d2226);--line:light-dark(#c3ccd3,#384047);--mute:light-dark(#47505a,#a6b0b8);--red:light-dark(#d01e13,#ff5246);--redbg:light-dark(#d01e13,#c42419);--ok:light-dark(#0b7a3e,#46c97f);--warn:light-dark(#a86a00,#f0b545);--bronze:#b5733e;--silver:#8e98a1;--gold:#d2a22a;--code:#0f1215}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -46,12 +46,12 @@ nav.top .wrap{display:flex;align-items:center;gap:8px;padding:6px max(5vw,16px);
 .links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 .links a{flex:none;text-decoration:none;padding:10px 10px;border-radius:6px;font-weight:500;font-size:15px;min-height:44px;display:flex;align-items:center}
 .links a:hover{background:color-mix(in srgb,var(--bg) 14%,transparent)}
-.links a.on{background:var(--red);color:#fff}
+.links a.on{background:var(--redbg);color:#fff}
 .view{display:none}
 .view.on{display:block}
 .btn{font:600 15px Inter,sans-serif;min-height:44px;padding:10px 18px;border-radius:8px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
 .btn.ghost{background:transparent;color:var(--ink)}
-.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.red{background:var(--redbg);border-color:var(--redbg);color:#fff}
 .btn:hover{filter:brightness(1.1)}
 .btn:focus-visible,.opt:focus-visible,select:focus-visible,.links a:focus-visible,.side button:focus-visible,.nav-grid button:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .btn:disabled{opacity:.45;cursor:not-allowed}
@@ -72,7 +72,7 @@ nav.top .wrap{display:flex;align-items:center;gap:8px;padding:6px max(5vw,16px);
 svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;font-family:Inter,sans-serif}
 .next{margin-top:16px;padding:14px 16px;border-left:5px solid var(--red);background:var(--bg);border-radius:0 10px 10px 0}
 .pill{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;background:var(--panel);white-space:nowrap}
-.pill.b{background:var(--bronze);color:#fff}.pill.s{background:var(--silver);color:#fff}.pill.g{background:var(--gold);color:#1a1300}.pill.r{background:var(--red);color:#fff}
+.pill.b{background:var(--bronze);color:#fff}.pill.s{background:var(--silver);color:#fff}.pill.g{background:var(--gold);color:#1a1300}.pill.r{background:var(--redbg);color:#fff}
 .split{display:grid;grid-template-columns:290px minmax(0,1fr);gap:28px;align-items:start}
 .side{display:flex;flex-direction:column;gap:4px;position:sticky;top:76px;max-height:calc(100vh - 96px);overflow-y:auto}
 .side button{all:unset;cursor:pointer;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:center;padding:9px 12px;border-radius:8px;min-height:44px}
@@ -230,7 +230,7 @@ table.ref td:first-child{font-weight:600}
 .links a.mobonly{display:none}
 .navr{display:flex;align-items:center;gap:8px;margin-left:auto}
 .pbtn{flex:none;min-height:40px;display:flex;align-items:center;padding:6px 14px;border-radius:8px;background:var(--bg);color:var(--ink);font:600 14px Inter,sans-serif;text-decoration:none;white-space:nowrap}
-.pbtn.on{background:var(--red);color:#fff}
+.pbtn.on{background:var(--redbg);color:#fff}
 .menu{display:none;flex:none;min-height:40px;align-items:center;gap:8px;padding:6px 12px;border-radius:8px;border:1px solid color-mix(in srgb,var(--bg) 35%,transparent);background:transparent;color:inherit;font:600 14px Inter,sans-serif;cursor:pointer}
 .bars{width:16px;height:2px;background:currentColor;box-shadow:0 -5px 0 currentColor,0 5px 0 currentColor}
 .menu:focus-visible,.sbtn:focus-visible,.pbtn:focus-visible{outline:3px solid var(--red);outline-offset:2px}
@@ -276,6 +276,11 @@ footer .fgrid a:hover{text-decoration:underline}
 @media(max-width:1199px){.links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--ink);padding:8px max(5vw,16px) 16px;border-top:1px solid color-mix(in srgb,var(--bg) 20%,transparent);box-shadow:0 16px 30px -16px rgba(0,0,0,.5)}.links.open{display:flex}.links a{min-height:48px;font-size:16px}.links a.mobonly{display:flex}.menu{display:flex}.pbtn{display:none}.navbar{position:relative}}
 @media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.daily{grid-template-columns:minmax(0,1fr)}.mobsel{display:flex}.side{display:none}}
 @media(max-width:600px){.grid3,.fgrid{grid-template-columns:minmax(0,1fr)}.sbtn .kbd{display:none}.codehead .hintx{display:none}.pager{grid-template-columns:minmax(0,1fr)}.pager .nx{grid-column:1}.founder-line{white-space:normal}}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--redbg);color:#fff;padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.pill.b{background:#8a4f22;color:#fff}.pill.s{background:#56616b;color:#fff}.pill.g{background:#e0b440;color:#1a1300}
+.mockcard{display:flex;flex-direction:column}.mockcard .pill{align-self:flex-start}.mockcard .btn{margin-top:auto;align-self:flex-start}
 @media(max-width:1000px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.split,.mock{grid-template-columns:minmax(0,1fr)}.side{position:static;flex-direction:row;overflow-x:auto;max-height:none;padding-bottom:6px}.side button{flex:none;width:230px}.side-h{display:none}}
 @media(max-width:760px){.hero-top,.grid2,.compare,.medal,.revgrid,.proj{grid-template-columns:minmax(0,1fr)}}
@@ -284,6 +289,7 @@ footer .fgrid a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
+<a class="skip" href="#home" id="skipLink">Skip to main content</a>
 <nav class="top" aria-label="Main"><div class="wrap navbar">
   <a class="brand" href="#home" aria-label="Lakehouse Hero home"><i></i>Lakehouse Hero</a>
   <div class="links" id="links">
@@ -296,7 +302,7 @@ footer .fgrid a:hover{text-decoration:underline}
   </div>
 </div></nav>
 
-<main>
+<main id="main" tabindex="-1">
 <!-- OVERVIEW -->
 <section class="view" id="v-home">
   <div class="band steel"><div class="wrap hero-top">
@@ -310,7 +316,7 @@ footer .fgrid a:hover{text-decoration:underline}
 
   <div class="band"><div class="wrap">
     <div class="sechead"><h2>Your learning path</h2><p class="muted">Four stages take you from first principles to the Professional certification. Select a stage to open it.</p></div>
-    <div class="fig" id="pipeFig"><svg id="pipe" aria-label="Your learning route. Select a station to open it."></svg><div class="ptip" id="ptip" role="status"></div></div>
+    <div class="fig" id="pipeFig"><svg id="pipe" role="group" aria-label="Your learning route. Select a station to open it."></svg><div class="ptip" id="ptip" role="status"></div></div>
     <div class="next" id="homeNext"></div>
   </div></div>
 
@@ -319,8 +325,8 @@ footer .fgrid a:hover{text-decoration:underline}
     <div class="grid3">
       <a class="feat" href="#learn"><span class="pill b">Learn</span><h3>Curriculum</h3><p>12 in-depth lessons in four stages, each with comparison tables, exam traps and a quick check.</p><span class="more">Open curriculum</span></a>
       <a class="feat" href="#lab"><span class="pill b">Learn</span><h3>Code Lab</h3><p>15 guided exercises in PySpark, SQL and YAML, with instant feedback, AI review and model solutions.</p><span class="more">Start coding</span></a>
-      <a class="feat" href="#practice"><span class="pill s">Practise</span><h3>Practice questions</h3><p><span id="qCount">146</span> exam-style questions by official domain, with explanations and a mistakes review.</p><span class="more">Start practising</span></a>
-      <a class="feat" href="#mock"><span class="pill s">Practise</span><h3>Mock exams</h3><p>Timed Associate and Professional exams weighted like the real thing, scored by domain.</p><span class="more">Take a mock exam</span></a>
+      <a class="feat" href="#practice"><span class="pill s">Practise</span><h3>Practice questions</h3><p><span id="qCount">166</span> exam-style questions by official domain, with explanations and a mistakes review.</p><span class="more">Start practising</span></a>
+      <a class="feat" href="#mock"><span class="pill s">Practise</span><h3>Mock exams</h3><p>Timed Associate, Associate renewal and Professional exams, weighted like the real thing and scored by domain.</p><span class="more">Take a mock exam</span></a>
       <a class="feat" href="#projects"><span class="pill g">Apply</span><h3>Hands-on projects</h3><p>Three portfolio projects on Databricks sample data, from a lakehouse to real-time CDC.</p><span class="more">Explore projects</span></a>
       <a class="feat" href="#cards"><span class="pill g">Revise</span><h3>Revision Hub</h3><p>40 flashcards with mastery tracking, renamed features, key numbers and a decision guide.</p><span class="more">Open Revision Hub</span></a>
     </div>
@@ -416,15 +422,15 @@ footer .fgrid a:hover{text-decoration:underline}
     <div><b>Lakehouse Hero</b><p class="small" style="margin:8px 0 0;max-width:34ch">Free, structured preparation for Databricks data engineers and certification candidates.</p></div>
     <div><h4>Learn</h4><a href="#learn">Curriculum</a><a href="#lab">Code Lab</a><a href="#projects">Projects</a></div>
     <div><h4>Practise</h4><a href="#practice">Practice questions</a><a href="#mock">Mock exams</a><a href="#cards">Revision Hub</a></div>
-    <div><h4>Resources</h4><a href="#exams">Exam guide</a><a href="#progress">My progress</a></div>
+    <div><h4>Resources</h4><a href="#exams">Exam guide</a><a href="#progress">My progress</a><a href="https://github.com/Levin29/Levin-s-Lakehouse-Hero/issues/new" target="_blank" rel="noopener">Send feedback</a></div>
   </div>
   <div class="fbottom"><p class="small" style="margin:0;max-width:70ch">Lakehouse Hero is an independent learning resource and is not affiliated with or endorsed by Databricks. Databricks, Delta Lake and Apache Spark are trademarks of their respective owners.</p>
   <p class="founder-line">© 2026 Lakehouse Hero · Founded by <strong style="white-space:nowrap">Levin Sekhar</strong></p></div>
 </div></footer>
 
-<div class="modal srch" id="srch"><div class="card"><input id="sq" type="search" placeholder="Search lessons, exercises, projects and key terms" aria-label="Search" autocomplete="off"><div class="res" id="sres"></div><p class="hint">Use the arrow keys to move, Enter to open, Esc to close.</p></div></div>
+<div class="modal srch" id="srch"><div class="card" role="dialog" aria-modal="true" aria-label="Search"><input id="sq" type="search" placeholder="Search lessons, exercises, projects and key terms" aria-label="Search" autocomplete="off"><div class="res" id="sres"></div><p class="hint">Use the arrow keys to move, Enter to open, Esc to close.</p></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<div class="modal" id="modal"><div class="card"><h3 id="mTitle"></h3><p id="mText"></p><div class="row"><button class="btn red" id="mOk">Confirm</button><button class="btn ghost" id="mNo">Cancel</button></div></div></div>
+<div class="modal" id="modal"><div class="card" role="dialog" aria-modal="true" aria-labelledby="mTitle"><h3 id="mTitle"></h3><p id="mText"></p><div class="row"><button class="btn red" id="mOk">Confirm</button><button class="btn ghost" id="mNo">Cancel</button></div></div></div>
 
 <script>
 {
@@ -820,7 +826,7 @@ const LX=[
 ];
 
 const RENAMES=[["Delta Live Tables (DLT)","Lakeflow Spark Declarative Pipelines"],["Databricks Workflows","Lakeflow Jobs"],["Databricks Asset Bundles (DABs)","Declarative Automation Bundles"],["APPLY CHANGES INTO","AUTO CDC"],["Repos","Git folders"],["Delta cache","Disk cache"]];
-const NUMBERS=[["VACUUM default retention","7 days"],["Delta log retention (time travel metadata)","30 days"],["spark.sql.shuffle.partitions default","200"],["Auto-broadcast join threshold","10 MB"],["Columns with data-skipping statistics","First 32"],["UNDROP window for managed tables","7 days"],["Auto Loader maxFilesPerTrigger default","1,000"],["Associate exam","45 scored questions, 90 minutes"],["Professional exam","60 scored questions, 120 minutes"],["Certification validity","2 years"]];
+const NUMBERS=[["VACUUM default retention","7 days"],["Delta log retention (time travel metadata)","30 days"],["spark.sql.shuffle.partitions default","200"],["Auto-broadcast join threshold","10 MB"],["Columns with data-skipping statistics","First 32"],["UNDROP window for managed tables","7 days"],["Auto Loader maxFilesPerTrigger default","1,000"],["Associate exam","45 scored questions, 90 minutes"],["Associate renewal exam","25 scored questions, 60 minutes"],["Professional exam","60 scored questions, 120 minutes"],["Certification validity","2 years"]];
 const DECIDE=[["Millions of files arriving continuously","Auto Loader"],["Scheduled SQL load of thousands of files","COPY INTO"],["Salesforce or SQL Server with change capture","Lakeflow Connect"],["Query an external database without copying","Lakehouse Federation"],["Share data with a non-Databricks partner","Delta Sharing (open sharing)"],["Joint analysis without exposing raw data","Clean Rooms"],["Append-only ingestion table","Streaming table"],["Precomputed aggregates for BI","Materialized view"],["Keep full history of dimension changes","AUTO CDC, SCD Type 2"],["Downstream needs only changed rows","Change Data Feed"],["Mask PII across thousands of tables","ABAC policy with governed tags"],["Re-run only the failed tasks","Repair run"],["Join a big table to a small lookup","Broadcast join"],["Layout for a new large table","Liquid clustering (CLUSTER BY AUTO)"],["Identity for production jobs and CI","Service principal"]];
 const SYNTAX=[
 ["Delta Lake","DESCRIBE HISTORY t;\nSELECT * FROM t VERSION AS OF 3;\nRESTORE TABLE t TO VERSION AS OF 3;\nOPTIMIZE t;            -- compact + cluster\nVACUUM t;              -- default 7-day retention\nALTER TABLE t CLUSTER BY (col);\nALTER TABLE t SET TBLPROPERTIES (delta.enableChangeDataFeed = true);"],
@@ -842,6 +848,38 @@ const PROJECTS=[
  steps:["Write a small generator that appends customer change events (inserts, updates, deletes) as JSON into a volume.","Ingest the changes and apply them with AUTO CDC into a customer dimension stored as SCD Type 2.","Stream order events with a 10-minute watermark and de-duplicate them within the watermark.","Upsert the streaming facts into silver with foreachBatch and MERGE.","Enable Change Data Feed on silver, and build an incremental gold table from table_changes.","Apply liquid clustering (CLUSTER BY AUTO) and confirm data skipping in the query profile.","Tag PII columns and protect them with column masks or an ABAC policy, plus a regional row filter.","Build an alert on quarantined records, and a cost and audit report from system tables."]}
 ];
 const STRATEGY=["Budget about two minutes per question. If one takes longer, flag it, choose your best answer and move on.","Read the final sentence of the question first: it tells you exactly what is being asked (cheapest, fastest, least code, most secure).","Eliminate clearly wrong options first. There is usually one distractor that is almost right; look for the detail that rules it out.","The exams use current product names (Lakeflow, Declarative Automation Bundles, AUTO CDC). Know both the old and new names.","Answer every question. Unanswered questions are marked incorrect.","Prefer managed, governed, serverless and declarative options when a question asks for the recommended or least-effort approach.","For online proctoring, test your system in advance and prepare a quiet, clear desk with valid ID. Check the official guide for current rules."];
+
+const MORE_QP=[
+["dev","A streaming query must process new data as micro-batches every 5 minutes. Which trigger do you set?",["trigger(availableNow=True)","trigger(processingTime='5 minutes')","trigger(once=True)","trigger(continuous='5 minutes')"],1,"processingTime starts a micro-batch at the given interval. availableNow processes the backlog and stops, and continuous is the experimental low-latency mode."],
+["dev","Streaming orders must be enriched with a customer dimension stored as a Delta table that changes a few times a day. Which pattern fits best?",["A stream-stream join with a long watermark","A stream-static join, where each micro-batch reads the latest version of the Delta dimension","Collect the dimension to the driver once at start-up","A cross join"],1,"In a stream-static join with a Delta table, each micro-batch uses the latest snapshot of the static side, so dimension updates are picked up without state."],
+["dev","The logic of a streaming table in a Lakeflow pipeline changed, and all historical data must be reprocessed with the new logic. What do you run?",["A normal pipeline update","A full refresh of that table, which clears its data and checkpoints and reprocesses from the source","VACUUM on the table","RESTORE TABLE"],1,"A full refresh truncates the streaming table and resets its streaming state, so all source data is processed again with the current definition."],
+["dev","An external Airflow deployment must start an existing Databricks job and pass a parameter. What is the standard approach?",["Copy the notebook into Airflow","Call the Jobs API run-now endpoint (for example through the Databricks Airflow provider) with job parameters","Use COPY INTO","Use Delta Sharing"],1,"The Jobs API, wrapped by the Databricks provider for Airflow, triggers existing jobs with parameters, keeping orchestration logic in one place."],
+["pin","A new Structured Streaming query reads a Kafka topic for the first time and must process all retained messages. Which option do you set?",["startingOffsets = 'earliest'","startingOffsets = 'latest'","maxOffsetsPerTrigger = 0","failOnDataLoss = true"],0,"earliest reads from the oldest retained offset on the first run. After that, the checkpoint tracks progress and startingOffsets is ignored."],
+["pin","Before ingesting change data from MySQL with a Lakeflow Connect database connector, what must be configured on the source?",["Nothing","Binary logging in row format, so row-level changes can be captured","Delta Sharing","A Unity Catalog volume on the MySQL server"],1,"Database CDC connectors read the source's change log. For MySQL that means the binary log, in ROW format, must be enabled and retained long enough."],
+["man","How do you multiply every element of an array column prices by 1.18 without exploding it?",["explode(prices) * 1.18","transform(prices, p -> p * 1.18)","array_agg(prices * 1.18)","prices * 1.18"],1,"Higher-order functions such as transform, filter, exists and aggregate operate on arrays in place, avoiding an explode and regroup."],
+["man","A daily full snapshot of a source table must be synchronised into a Delta table, including deleting rows that no longer exist in the source. Which MERGE clause handles the deletes?",["WHEN MATCHED THEN DELETE","WHEN NOT MATCHED BY SOURCE THEN DELETE","WHEN NOT MATCHED THEN DELETE","DELETE is not possible in MERGE"],1,"WHEN NOT MATCHED BY SOURCE targets rows in the target that have no match in the source, which is exactly the set removed upstream."],
+["pmon","Which system table helps you find the slowest SQL warehouse queries in the last week, with their users and durations?",["system.query.history","system.billing.list_prices","system.access.column_lineage","system.compute.node_types"],0,"system.query.history records queries run on SQL warehouses and serverless compute, including duration, status and user."],
+["pmon","The team wants to be notified when a nightly job runs much longer than usual, even if it eventually succeeds. What do you configure?",["A retry policy","A duration threshold (expected completion time) with a notification on the job","A cluster policy","An expectation"],1,"Jobs support duration warning thresholds; when a run exceeds the threshold, the configured notification destinations are alerted."],
+["perf","Queries filter on a column that is the 45th column of a wide Delta table, and data skipping isn't helping. Why, and how do you fix it?",["Delta never skips files","Statistics are collected for the first 32 columns by default; move the column earlier or list it in delta.dataSkippingStatsColumns","Run VACUUM","Disable Photon"],1,"Data skipping relies on per-file min/max statistics, collected by default for the first 32 columns. delta.dataSkippingStatsColumns lets you choose the columns explicitly."],
+["perf","A fault-tolerant batch job runs on classic job compute and the team wants to reduce cost. Which change usually helps most without code changes?",["Use spot (preemptible) instances for workers while keeping an on-demand driver","Switch to an all-purpose cluster","Disable autoscaling and add more nodes","Increase driver memory"],0,"Spot workers are much cheaper; Spark retries tasks lost to preemption, and an on-demand driver keeps the job itself stable."],
+["perf","Which runtime feature automatically splits oversized partitions in a sort-merge join?",["Dynamic file pruning","Adaptive Query Execution skew join handling","Deletion vectors","Predictive optimization"],1,"AQE detects skewed partitions from shuffle statistics and splits them into smaller tasks during sort-merge joins. It is enabled by default."],
+["perf","A large intermediate DataFrame is used by five separate actions in one notebook, and each action recomputes it. What avoids the recomputation?",["df.cache() (or persist()), then run an action to materialise it","Disk cache only","OPTIMIZE","Increase shuffle partitions"],0,"Spark caching stores the computed DataFrame in executor memory or disk for reuse within the application; it is lazy until an action runs."],
+["sec","A notebook needs a JDBC password. What is the secure way to supply it?",["Hard-code it in the notebook","Store it in a Databricks secret scope and read it with dbutils.secrets.get, which also redacts it in output","Put it in a widget default value","Save it in a Delta table"],1,"Secrets keep credentials out of code and logs; secret values printed in notebooks are shown as [REDACTED]."],
+["sec","Replacing each customer's exact age with an age band such as 30–39 before sharing data is an example of which technique?",["Tokenisation","Generalisation","Encryption at rest","Suppression"],1,"Generalisation reduces precision to lower re-identification risk while keeping data useful; suppression removes values entirely."],
+["pgov","How can you list every table in a catalog together with its owner and comment using SQL?",["SHOW CLUSTERS","Query the catalog's information_schema.tables view","DESCRIBE HISTORY","SELECT * FROM system.billing.usage"],1,"Each Unity Catalog catalog exposes an information_schema with views such as tables and columns, including owners and comments."],
+["dbg","A CI pipeline must deploy a bundle with a different catalog value without editing databricks.yml. How?",["It isn't possible","Pass the value on the command line, for example databricks bundle deploy -t prod --var=\"catalog=prod_cat\"","Edit the deployed job in the UI","Use %run"],1,"Bundle variables can be set with --var flags or BUNDLE_VAR_ environment variables, overriding defaults and target values at deploy time."],
+["dbg","The Spark UI Executors tab shows very high GC time for most tasks. What does this indicate?",["Network latency","Memory pressure: executors spend time reclaiming memory, so reduce data per task or increase memory","Too few files","A Unity Catalog permission problem"],1,"High garbage collection time signals executors under memory pressure. More partitions, less caching or larger executors usually help."],
+["mod","Analysts only ever need each customer's current address, never its history. Which SCD type fits?",["SCD Type 1","SCD Type 2","SCD Type 3","No dimension at all"],0,"Type 1 overwrites attributes in place and keeps only the current value; Type 2 is needed only when history matters."]
+];
+MORE_QP.forEach((q,i)=>QS.push({id:"P"+(QP.length+i),e:"P",d:q[0],q:q[1],o:q[2],a:q[3],x:q[4]}));
+
+DOM.R={ing:["Data Ingestion and Loading",32],trf:["Data Transformation and Modeling",24],jobs:["Working with Lakeflow Jobs",12],cicd:["Implementing CI/CD",12],mon:["Troubleshooting, Monitoring and Optimization",12],gov:["Governance and Security",8]};
+EXAMS.R={name:"Data Engineer Associate Renewal",q:25,min:60,fee:"USD 200",exp:"An existing Associate credential that has expired or expires within 2 months",lang:"English, Japanese, Brazilian Portuguese, Korean",ver:"Renewal exam guide, August 2026",url:"https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Data-Engineer-Associate-Renewal-Exam-Guide-August-2026.pdf",delivery:"Online proctored only"};
+const EN={A:"Associate",P:"Professional",R:"Associate renewal"};
+const PILL={A:"s",P:"r",R:"g"};
+const poolFor=e=>e==="R"?QS.filter(q=>q.e==="A"&&DOM.R[q.d]):QS.filter(q=>q.e===e);
+const REPO="https://github.com/Levin29/Levin-s-Lakehouse-Hero";
+const issueUrl=q=>REPO+"/issues/new?title="+encodeURIComponent("Question "+q.id+": ")+"&body="+encodeURIComponent("**Question "+q.id+"** ("+(q.gen?"AI-generated":(q.e==="A"?"Associate":"Professional"))+")\n\n> "+q.q+"\n\n**What looks wrong or could be improved?**\n\n");
 
 // ---------- state ----------
 const KEY="lakehouse-hero-v1";
@@ -960,7 +998,7 @@ pipeS.addEventListener("keydown",e=>{const g=e.target.closest(".st");if(g&&(e.ke
 
 // ---------- curriculum ----------
 let curLesson=1,pipeAnimated=false;
-const SCOL=["var(--bronze)","var(--silver)","var(--gold)","var(--red)"];
+const SCOL=["#8a4f22","#56616b","#8a6a00","var(--red)"];
 const miniPick={};
 function renderMini(){const lx=LX[curLesson-1];if(!miniPick[curLesson]){const doms=Object.keys(DOMLESSON).filter(k=>DOMLESSON[k]===curLesson);let pool=QS.filter(q=>doms.includes(q.d)||lx.kw.test(q.q));if(pool.length<3)pool=QS.filter(q=>lx.kw.test(q.q+" "+q.x));miniPick[curLesson]={qs:shuffle(pool).slice(0,3),ans:{}}}
   const m=miniPick[curLesson];
@@ -1092,11 +1130,11 @@ function renderQ(){const A=$("pArea");
   const {q,order}=P.deck[P.i];
   A.innerHTML=`<div class="qcard"><div class="qmeta"><span>Question ${P.i+1} of ${P.deck.length}</span><span>${DOM[q.e][q.d][0]}${q.gen?" · AI-generated":""}</span><span>Correct so far: ${P.right}</span></div>
    <div class="bar ok" style="margin-bottom:16px"><i style="width:${P.i/P.deck.length*100}%"></i></div>
-   <div class="qtext">${esc(q.q)}</div><div class="opts">${order.map((oi,k)=>`<button class="opt" data-o="${oi}"><span class="k">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`).join("")}</div><div id="ex"></div><p class="hint">Keyboard: press A–D to answer, Enter for the next question.</p></div>`;
+   <div class="qtext">${esc(q.q)}</div><div class="opts">${order.map((oi,k)=>`<button class="opt" data-o="${oi}"><span class="k">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`).join("")}</div><div id="ex" aria-live="polite"></div><p class="hint">Keyboard: press A–D to answer, Enter for the next question.</p></div>`;
   A.querySelectorAll(".opt").forEach(b=>b.onclick=()=>answer(+b.dataset.o,b))}
 function answer(oi,btn){if(P.answered)return;P.answered=true;const q=P.deck[P.i].q;const ok=oi===q.a;if(ok)P.right++;if(!q.gen)record(q,ok);
   document.querySelectorAll("#pArea .opt").forEach(b=>{const o=+b.dataset.o;if(o===q.a)b.classList.add("right");else if(b===btn)b.classList.add("wrong")});
-  $("ex").innerHTML=`<div class="expl ${ok?"":"bad"}"><b>${ok?"Correct.":"Incorrect."}</b> ${esc(q.x)}</div><div class="row" style="margin-top:14px"><button class="btn red" id="nx">${P.i+1<P.deck.length?"Next question":"View results"}</button><a class="small" href="#learn" id="rl">Review Lesson ${DOMLESSON[q.d]}</a></div>`;
+  $("ex").innerHTML=`<div class="expl ${ok?"":"bad"}"><b>${ok?"Correct.":"Incorrect."}</b> ${esc(q.x)}</div><div class="row" style="margin-top:14px"><button class="btn red" id="nx">${P.i+1<P.deck.length?"Next question":"View results"}</button><a class="small" href="#learn" id="rl">Review Lesson ${DOMLESSON[q.d]}</a><a class="small" href="${issueUrl(q)}" target="_blank" rel="noopener">Report an issue</a></div>`;
   $("nx").onclick=()=>{P.i++;P.answered=false;renderQ()};$("nx").focus();$("rl").onclick=()=>{curLesson=DOMLESSON[q.d]}}
 
 
@@ -1134,14 +1172,14 @@ Reply with JSON only: {"questions":[{"q":"question text","o":["option","option",
 // ---------- mock exams ----------
 let M=null,tick=null;
 function mockStart(){const A=$("mockArea");clearInterval(tick);const hist=S.mocks.slice(-5).reverse();
-  A.innerHTML=`<div class="grid2">${["A","P"].map(e=>{const n=Math.min(EXAMS[e].q,QS.filter(q=>q.e===e).length);return`<div class="card"><span class="pill ${e==="A"?"s":"r"}">${e==="A"?"Associate":"Professional"}</span><h3>${EXAMS[e].name} mock exam</h3><table class="kv"><tr><td>Questions</td><td>${n}</td></tr><tr><td>Time limit</td><td>${n*2} minutes</td></tr><tr><td>Real exam</td><td>${EXAMS[e].q} scored questions, ${EXAMS[e].min} minutes</td></tr><tr><td>Target score</td><td>70% or higher</td></tr></table><button class="btn red" data-e="${e}">Begin ${e==="A"?"Associate":"Professional"} exam</button></div>`}).join("")}</div>
-  <p class="note" style="margin-top:16px">Questions are drawn in proportion to the official domain weights. Databricks does not publish the passing score, so aim for 70% or more before booking.</p>
-  ${hist.length?`<h2 style="margin-top:28px">Recent attempts</h2>${hist.map(m=>`<div class="drow"><span>${m.e==="A"?"Associate":"Professional"} · ${esc(m.date)}</span><div class="bar ${m.s>=70?"ok":""}"><i style="width:${m.s}%"></i></div><span class="v">${m.s}%</span></div>`).join("")}`:""}`;
+  A.innerHTML=`<div class="grid3">${["A","R","P"].map(e=>{const n=Math.min(EXAMS[e].q,poolFor(e).length);return`<div class="card mockcard"><span class="pill ${PILL[e]}">${EN[e]}</span><h3>${EXAMS[e].name} mock exam</h3><table class="kv"><tr><td>Questions</td><td>${n}</td></tr><tr><td>Time limit</td><td>${Math.round(EXAMS[e].min*n/EXAMS[e].q)} minutes</td></tr><tr><td>Real exam</td><td>${EXAMS[e].q} scored questions, ${EXAMS[e].min} minutes</td></tr><tr><td>Target score</td><td>70% or higher</td></tr></table><button class="btn red" data-e="${e}">Begin ${EN[e]} exam</button></div>`}).join("")}</div>
+  <p class="note" style="margin-top:16px">Questions are drawn in proportion to each exam's official domain weights, at the real exam's pace. The renewal exam is for holders of an Associate credential that has expired or expires within two months. Databricks does not publish passing scores, so aim for 70% or more before booking.</p>
+  ${hist.length?`<h2 style="margin-top:28px">Recent attempts</h2>${hist.map(m=>`<div class="drow"><span>${EN[m.e]||""} · ${esc(m.date)}</span><div class="bar ${m.s>=70?"ok":""}"><i style="width:${m.s}%"></i></div><span class="v">${m.s}%</span></div>`).join("")}`:""}`;
   A.querySelectorAll("[data-e]").forEach(b=>b.onclick=()=>beginMock(b.dataset.e))}
-function beginMock(e){const all=QS.filter(q=>q.e===e);const n=Math.min(EXAMS[e].q,all.length);const picked=[];
+function beginMock(e){const all=poolFor(e);const n=Math.min(EXAMS[e].q,all.length);const picked=[];
   Object.keys(DOM[e]).forEach(k=>{const want=Math.max(1,Math.round(n*DOM[e][k][1]/100));picked.push(...shuffle(all.filter(q=>q.d===k)).slice(0,want))});
   let rest=shuffle(all.filter(q=>!picked.includes(q)));while(picked.length<n&&rest.length)picked.push(rest.pop());
-  M={e,qs:shuffle(picked.slice(0,n)).map(q=>({q,order:shuffle([0,1,2,3])})),ans:{},flag:{},i:0,end:Date.now()+n*120000};
+  M={e,qs:shuffle(picked.slice(0,n)).map(q=>({q,order:shuffle([0,1,2,3])})),ans:{},flag:{},i:0,end:Date.now()+Math.round(EXAMS[e].min*60000*n/EXAMS[e].q)};
   tick=setInterval(()=>{if(!M)return;const left=M.end-Date.now();if(left<=0){finishMock();return}const t=$("tm");if(t){t.textContent=fmt(left);t.classList.toggle("low",left<300000)}},1000);renderMock()}
 const fmt=ms=>{const s=Math.max(0,Math.ceil(ms/1000));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
 function renderMock(){const A=$("mockArea");const it=M.qs[M.i],q=it.q;const answered=Object.keys(M.ans).length;
@@ -1159,7 +1197,7 @@ function finishMock(){clearInterval(tick);if(!M)return;const e=M.e;let right=0;c
   const s=Math.round(right/M.qs.length*100);S.mocks.push({e,s,date:new Date().toLocaleDateString()});markDay();save();toast(`Mock exam submitted · ${s}%`);const res=M;M=null;
   $("mockArea").innerHTML=`<div class="grid2"><div><h2>${s>=70?"Above target":"Below target"}</h2><div class="score" style="color:${s>=70?"var(--ok)":"var(--red)"}">${s}%</div><p style="font-size:18px">${right} of ${res.qs.length} correct on the ${EXAMS[e].name} mock exam.</p><p class="muted">${s>=80?"Well prepared. Take one more mock a few days before your exam.":s>=70?"Above target. Strengthen your weakest domains to build a safety margin.":"Focus on the weakest domains below, then retake the mock exam."}</p><div class="row"><button class="btn red" id="again2">Back to mock exams</button><a class="btn ghost" href="#progress">View progress</a></div></div>
    <div><h3>Score by domain</h3>${Object.keys(DOM[e]).filter(k=>per[k]).map(k=>{const p=per[k],v=Math.round(p.r/p.t*100);return`<div class="drow"><span>${DOM[e][k][0]}</span><div class="bar ${v>=70?"ok":""}"><i style="width:${v}%"></i></div><span class="v">${p.r}/${p.t}</span></div>`}).join("")}</div></div>
-   <h2 style="margin-top:28px">Answer review</h2>${res.qs.map((it,i)=>{const ok=res.ans[i]===it.q.a;return`<details><summary>${ok?"✓":"✗"} ${i+1}. ${esc(it.q.q)}</summary><p style="margin-top:8px">${res.ans[i]!==undefined?`Your answer: ${esc(it.q.o[res.ans[i]])}<br>`:"Not answered<br>"}<b>Correct answer: ${esc(it.q.o[it.q.a])}</b></p><p class="muted">${esc(it.q.x)}</p></details>`}).join("")}`;
+   <h2 style="margin-top:28px">Answer review</h2>${res.qs.map((it,i)=>{const ok=res.ans[i]===it.q.a;return`<details><summary>${ok?"✓":"✗"} ${i+1}. ${esc(it.q.q)}</summary><p style="margin-top:8px">${res.ans[i]!==undefined?`Your answer: ${esc(it.q.o[res.ans[i]])}<br>`:"Not answered<br>"}<b>Correct answer: ${esc(it.q.o[it.q.a])}</b></p><p class="muted">${esc(it.q.x)}</p><a class="small" href="${issueUrl(it.q)}" target="_blank" rel="noopener">Report an issue with this question</a></details>`}).join("")}`;
   $("again2").onclick=mockStart;window.scrollTo(0,0)}
 
 // ---------- flashcards ----------
@@ -1207,8 +1245,27 @@ function renderProgress(){const t=totals();const tips=[];
   <div><h2>Four-week study plan</h2><ol><li style="margin-bottom:.5em"><b>Week 1:</b> Lessons 1–4 and Code Lab exercises 1–3, then 20 practice questions.</li><li style="margin-bottom:.5em"><b>Week 2:</b> Lessons 5–8 and the ingestion, MERGE and pipeline exercises. Practise ingestion, transformation and Jobs.</li><li style="margin-bottom:.5em"><b>Week 3:</b> Lessons 9–11 and the governance and bundle exercises. Practise CI/CD, governance and monitoring, and review incorrect answers.</li><li><b>Week 4:</b> Two timed mock exams. Review every incorrect answer, and book the exam once you score 80% or more twice.</li></ol></div></div>
   ${["A","P"].map(e=>{const st=domStats(e);return`<h2 style="margin-top:28px">${EXAMS[e].name}: accuracy by domain</h2>${Object.keys(DOM[e]).map(k=>{const o=st[k];const v=o.att?Math.round(o.right/o.att*100):0;return`<div class="drow"><span>${DOM[e][k][0]} <span class="muted small">· ${o.seen}/${o.tot} attempted</span></span><div class="bar ${v>=70?"ok":""}"><i style="width:${v}%"></i></div><span class="v">${o.att?v+"%":"–"}</span></div>`}).join("")}`}).join("")}
   <p class="note" style="margin-top:16px">Readiness = accuracy × coverage for each domain, weighted by the official exam domain weights.</p>
-  <button class="btn ghost" id="reset" style="margin-top:12px">Reset all progress</button>`;
+  <section class="panel" style="margin-top:32px" aria-labelledby="bkH"><h2 id="bkH">Back up or move your progress</h2>
+   <p class="muted" style="max-width:70ch">Progress is saved in this browser only. Back it up to keep it safe, or to continue on another device or browser.</p>
+   <div class="grid2" style="margin-top:12px"><div><h3>Back up</h3><div class="row"><button class="btn red" id="bkDl">Download backup file</button><button class="btn ghost" id="bkCopy">Copy backup code</button></div><p class="small muted" style="margin:10px 0 0">The file or code contains only your study progress, no personal details.</p></div>
+   <div><h3>Restore</h3><div class="row"><label class="btn ghost" for="bkFile" style="cursor:pointer">Restore from file</label><input type="file" id="bkFile" accept=".json,application/json" class="sr-only"></div>
+   <details style="margin-top:10px"><summary>Or paste a backup code</summary><label for="bkCode" class="sr-only">Backup code</label><textarea id="bkCode" rows="3" style="width:100%;font:14px ui-monospace,monospace;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);margin-top:8px" placeholder="Paste your backup code here"></textarea><button class="btn ghost" id="bkPaste" style="margin-top:8px">Restore from code</button></details>
+   <p class="small" id="bkMsg" role="status" aria-live="polite" style="margin:10px 0 0"></p></div></div></section>
+  <div class="row" style="margin-top:24px"><button class="btn link" id="reset">Reset all progress</button></div>`;
+  bindBackup();
   $("reset").onclick=()=>ask("Reset all progress?","This permanently clears lessons, Code Lab work, answers and mock exam results stored in this browser.",()=>{S={done:{},qs:{},mocks:[],lab:{},labScore:{},days:{},daily:{},fc:{},proj:{}};save();renderProgress()})}
+
+// ---------- backup ----------
+const enc=s=>btoa(unescape(encodeURIComponent(s)));const dec=s=>decodeURIComponent(escape(atob(s.trim())));
+function backupJSON(){return JSON.stringify({app:"lakehouse-hero",v:1,saved:new Date().toISOString(),data:S})}
+function applyBackup(txt){let o;try{o=JSON.parse(txt)}catch(e){try{o=JSON.parse(dec(txt))}catch(e2){o=null}}
+  if(!o||o.app!=="lakehouse-hero"||!o.data||typeof o.data!=="object"){$("bkMsg").textContent="That isn't a valid Lakehouse Hero backup. Check the file or code and try again.";return}
+  ask("Restore this backup?","This replaces the progress in this browser with the backup saved on "+new Date(o.saved).toLocaleString()+".",()=>{S=Object.assign({done:{},qs:{},mocks:[],lab:{},labScore:{},days:{},daily:{},fc:{},proj:{}},o.data);save();renderProgress();toast("Progress restored");$("bkMsg").textContent="Progress restored successfully."})}
+function bindBackup(){
+  $("bkDl").onclick=()=>{try{const b=new Blob([backupJSON()],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="lakehouse-hero-progress-"+dayKey(new Date())+".json";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);$("bkMsg").textContent="Backup file downloaded. Keep it somewhere safe."}catch(e){$("bkMsg").textContent="Download isn't available here. Use Copy backup code instead."}};
+  $("bkCopy").onclick=async()=>{try{await navigator.clipboard.writeText(enc(backupJSON()));$("bkMsg").textContent="Backup code copied. Paste it somewhere safe, such as a note or an email to yourself.";toast("Backup code copied")}catch(e){$("bkCode").value=enc(backupJSON());$("bkCode").closest("details").open=true;$("bkMsg").textContent="Couldn't copy automatically. The code is shown in the box; select and copy it."}};
+  $("bkFile").onchange=()=>{const f=$("bkFile").files[0];if(!f)return;const r=new FileReader();r.onload=()=>applyBackup(String(r.result));r.readAsText(f);$("bkFile").value=""};
+  $("bkPaste").onclick=()=>{const t=$("bkCode").value;if(!t.trim()){$("bkMsg").textContent="Paste a backup code first.";return}applyBackup(t)}}
 
 // ---------- exam guide ----------
 function renderExams(){$("examArea").innerHTML=`<p class="note" style="margin:0 0 16px">Syllabus last checked against the official guides on ${SYL.checked}.</p><div class="grid2">${["A","P"].map(e=>{const x=EXAMS[e];return`<div class="card"><span class="pill r wrap">${x.ver}</span><h2 style="margin-top:12px">${x.name}</h2>
@@ -1216,6 +1273,9 @@ function renderExams(){$("examArea").innerHTML=`<p class="note" style="margin:0 
    <h3>Exam domains</h3>${Object.keys(DOM[e]).map(k=>`<div class="drow"><span>${DOM[e][k][0]}</span><div class="bar"><i style="width:${DOM[e][k][1]*4}%"></i></div><span class="v">${DOM[e][k][1]}%</span></div>`).join("")}
    <h3 style="margin-top:18px">Recommended Databricks Academy training</h3><ul>${x.train.map(t=>`<li>${t}</li>`).join("")}</ul>
    <a class="btn ghost" href="${x.url}" target="_blank" rel="noopener">Official exam guide (PDF)</a></div>`}).join("")}</div>
+  <div class="card" style="margin-top:24px"><div class="row" style="justify-content:space-between;align-items:flex-start"><div><span class="pill g">${EXAMS.R.ver}</span><h2 style="margin-top:12px">${EXAMS.R.name}</h2></div><a class="btn ghost" href="${EXAMS.R.url}" target="_blank" rel="noopener">Official renewal guide (PDF)</a></div>
+   <div class="grid2"><table class="kv">${[["Scored questions",EXAMS.R.q+" multiple choice"],["Time limit",EXAMS.R.min+" minutes"],["Registration fee",EXAMS.R.fee+" plus applicable taxes"],["Eligibility",EXAMS.R.exp],["Delivery",EXAMS.R.delivery],["Validity","2 years"]].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("")}</table>
+   <div><h3>Exam domains</h3>${Object.keys(DOM.R).map(k=>`<div class="drow"><span>${DOM.R[k][0]}</span><div class="bar"><i style="width:${DOM.R[k][1]*3}%"></i></div><span class="v">${DOM.R[k][1]}%</span></div>`).join("")}<p class="small muted" style="margin-top:10px">Same topics as the Associate exam, without the platform domain. Practise with the <a href="#mock">renewal mock exam</a>.</p></div></div></div>
   <div class="grid2" style="margin-top:32px"><div><h2>Exam-day strategy</h2><ol>${STRATEGY.map(s=>`<li style="margin-bottom:.6em">${esc(s)}</li>`).join("")}</ol></div>
   <div><h2>Your final-week checklist</h2><ol><li style="margin-bottom:.6em">Score 80% or higher on two consecutive mock exams.</li><li style="margin-bottom:.6em">Clear every question in <a href="#practice">Previously incorrect</a>.</li><li style="margin-bottom:.6em">Master all flashcards and read the <a href="#cards">cheat sheet</a> twice.</li><li style="margin-bottom:.6em">Complete at least Project 1 so the concepts are hands-on, not memorised.</li><li>Re-read the official exam guide to confirm nothing has changed.</li></ol></div></div>`}
 
@@ -1250,6 +1310,7 @@ document.addEventListener("keydown",e=>{
   else if($("v-mock").classList.contains("on")&&M){const os=$("mockArea").querySelectorAll(".opt");if(idx>=0&&os[idx]){e.preventDefault();os[idx].click()}else if(e.key==="ArrowRight"&&!$("nv").disabled){$("nv").click()}else if(e.key==="ArrowLeft"&&!$("pv").disabled){$("pv").click()}else if(k==="f"){$("fl").click()}}
 });
 
+$("skipLink").onclick=e=>{e.preventDefault();const v=document.querySelector(".view.on");const t=v&&(v.querySelector("h1")||v);if(t){t.setAttribute("tabindex","-1");t.focus()}};
 // ---------- mobile menu ----------
 $("menuBtn").onclick=()=>{const o=$("links").classList.toggle("open");$("menuBtn").setAttribute("aria-expanded",o)};
 $("links").addEventListener("click",e=>{if(e.target.closest("a")){$("links").classList.remove("open");$("menuBtn").setAttribute("aria-expanded","false")}});
