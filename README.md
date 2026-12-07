@@ -2,7 +2,7 @@
 
 Free, structured preparation for Databricks data engineers, from first principles to certification.
 
-**Live site:** https://levin29.github.io/Levin-s-Lakehouse-Hero/
+**Live site:** https://lakehousehero.vercel.app/
 
 ## What's inside
 
